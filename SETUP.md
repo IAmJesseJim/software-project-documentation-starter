@@ -22,13 +22,28 @@ cd [repository-directory]
 ```
 
 ## 4. Install dependencies
-Use the package manager and lockfile committed by the project.
+Use the dependency manifest and lockfile for the project's language and package manager.
 
 ```bash
 npm ci
 ```
 
-Replace this with the actual command for the selected stack.
+Replace this with the actual command for the selected stack. Common dependency manifests are:
+
+| Language | Dependency manifest | Lockfile or resolved dependency file | Package manager examples |
+|---|---|---|---|
+| Python | `requirements.txt` or `pyproject.toml` | `requirements.txt` may be pinned directly; `uv.lock`, `poetry.lock`, or `Pipfile.lock` may be used by the selected tool | pip, uv, Poetry, Pipenv |
+| JavaScript / TypeScript | `package.json` | `package-lock.json`, `yarn.lock`, or `pnpm-lock.yaml` | npm, Yarn, pnpm |
+| Java | `pom.xml` (Maven) or `build.gradle` / `build.gradle.kts` (Gradle) | Maven: `pom.xml`; Gradle: `gradle.lockfile` or dependency locks | Maven, Gradle |
+| C# / .NET | `*.csproj`, `*.fsproj`, or `packages.config` | `packages.lock.json` | NuGet, `dotnet` CLI |
+| Go | `go.mod` | `go.sum` | `go` modules |
+| Ruby | `Gemfile` | `Gemfile.lock` | Bundler |
+| Rust | `Cargo.toml` | `Cargo.lock` | Cargo |
+| PHP | `composer.json` | `composer.lock` | Composer |
+| Swift | `Package.swift` | `Package.resolved` | Swift Package Manager |
+| Dart / Flutter | `pubspec.yaml` | `pubspec.lock` | Dart Pub / Flutter |
+
+For Python, `requirements.txt` is a valid dependency manifest and is used with pip, but it is not the only modern option; `pyproject.toml` is also commonly used for Python package metadata and dependencies.
 
 ## 5. Environment configuration
 Create a local environment file from the safe example template:

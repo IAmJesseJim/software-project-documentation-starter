@@ -1,0 +1,7 @@
+{
+  "name": "[project-name]",
+  "private": true,
+  "description": "JavaScript / TypeScript dependency manifest template",
+  "dependencies": {},
+  "devDependencies": {}
+}
