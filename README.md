@@ -45,6 +45,18 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [PERFORMANCE.md](PERFORMANCE.md) | Performance targets, benchmarks, and optimization guidance |
 | [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES) | Third-party components, licenses, and required notices |
 | [LICENSE](LICENSE) | MIT license terms for the project |
+| [requirements.txt](requirements.txt) | Python dependencies for pip |
+| [pyproject.toml](pyproject.toml) | Python project metadata and dependencies |
+| [package.json](package.json) | JavaScript / TypeScript project metadata and dependencies |
+| [pom.xml](pom.xml) | Java dependencies and build configuration for Maven |
+| [build.gradle.kts](build.gradle.kts) | Java / Kotlin dependencies and build configuration for Gradle |
+| [App.csproj](App.csproj) | C# / .NET project and dependency configuration |
+| [go.mod](go.mod) | Go module metadata and dependencies |
+| [Gemfile](Gemfile) | Ruby dependencies for Bundler |
+| [Cargo.toml](Cargo.toml) | Rust package metadata and dependencies |
+| [composer.json](composer.json) | PHP project metadata and dependencies |
+| [Package.swift](Package.swift) | Swift package metadata and dependencies |
+| [pubspec.yaml](pubspec.yaml) | Dart / Flutter project metadata and dependencies |
 
 ## Technology stack
 | Layer | Technology | Notes |
@@ -91,18 +103,18 @@ cd [repository-directory]
 ├── GLOSSARY.md
 ├── LOGGING & MONITORING.md
 ├── PERFORMANCE.md
-├── requirements.txt
-├── pyproject.toml
-├── package.json
-├── pom.xml
-├── build.gradle.kts
-├── App.csproj
-├── go.mod
-├── Gemfile
-├── Cargo.toml
-├── composer.json
-├── Package.swift
-├── pubspec.yaml
+├── requirements.txt       # Python (pip)
+├── pyproject.toml         # Python
+├── package.json           # JavaScript / TypeScript
+├── pom.xml                # Java (Maven)
+├── build.gradle.kts       # Java / Kotlin (Gradle)
+├── App.csproj             # C# / .NET
+├── go.mod                 # Go
+├── Gemfile                # Ruby
+├── Cargo.toml             # Rust
+├── composer.json          # PHP
+├── Package.swift          # Swift
+├── pubspec.yaml           # Dart / Flutter
 ├── THIRD-PARTY-NOTICES
 └── LICENSE
 ```
