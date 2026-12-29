@@ -3,7 +3,7 @@
 > A concise one-sentence description of the product and the problem it solves.
 
 [![Status](https://img.shields.io/badge/status-in%20development-yellow)]()
-[![License](https://img.shields.io/badge/license-TBD-lightgrey)]()
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ## Overview
 Explain what the project does, who it serves, and why it exists. Keep this section understandable to a new contributor, stakeholder, or user.
@@ -40,6 +40,7 @@ Explain what the project does, who it serves, and why it exists. Keep this secti
 | [GLOSSARY.md](GLOSSARY.md) | Project terminology and shared domain definitions |
 | [LOGGING & MONITORING.md](LOGGING%20%26%20MONITORING.md) | Telemetry, logs, alerts, dashboards, and incident signals |
 | [PERFORMANCE.md](PERFORMANCE.md) | Performance targets, benchmarks, and optimization guidance |
+| [LICENSE](LICENSE) | MIT license terms for the project |
 
 ## Technology stack
 | Layer | Technology | Notes |
@@ -85,7 +86,8 @@ cd [repository-directory]
 ├── ERROR HANDLING.md
 ├── GLOSSARY.md
 ├── LOGGING & MONITORING.md
-└── PERFORMANCE.md
+├── PERFORMANCE.md
+└── LICENSE
 ```
 
 ## Contribution
@@ -97,4 +99,4 @@ Read `AGENTS.md` and `FEATURE DEVELOPMENT.md` before making changes. Use focused
 - **Last reviewed:** [YYYY-MM-DD]
 
 ## License
-[Specify the license and any usage restrictions.]
+This project is licensed under the [MIT License](LICENSE).
