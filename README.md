@@ -30,6 +30,16 @@ Explain what the project does, who it serves, and why it exists. Keep this secti
 | [INTEGRATIONS.md](INTEGRATIONS.md) | External services and third-party integrations |
 | [TESTING & QA.md](TESTING%20%26%20QA.md) | Test strategy and quality gates |
 | [DEBUGGING.md](DEBUGGING.md) | Troubleshooting and diagnostics |
+| [CHANGELOG.md](CHANGELOG.md) | User-facing changes and release history |
+| [CODING STANDARDS.md](CODING%20STANDARDS.md) | Language, formatting, naming, and code review conventions |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow and pull request expectations |
+| [DEPLOYMENT.md](DEPLOYMENT.md) | Build, release, environment, and rollback procedures |
+| [DEVOPS.md](DEVOPS.md) | CI/CD, infrastructure, automation, and operational workflows |
+| [ENVIRONMENT VARIABLES.md](ENVIRONMENT%20VARIABLES.md) | Configuration variables and environment-specific settings |
+| [ERROR HANDLING.md](ERROR%20HANDLING.md) | Error contracts, recovery behavior, and reporting conventions |
+| [GLOSSARY.md](GLOSSARY.md) | Project terminology and shared domain definitions |
+| [LOGGING & MONITORING.md](LOGGING%20%26%20MONITORING.md) | Telemetry, logs, alerts, dashboards, and incident signals |
+| [PERFORMANCE.md](PERFORMANCE.md) | Performance targets, benchmarks, and optimization guidance |
 
 ## Technology stack
 | Layer | Technology | Notes |
@@ -65,7 +75,17 @@ cd [repository-directory]
 ├── MCP CONNECTION.md
 ├── INTEGRATIONS.md
 ├── TESTING & QA.md
-└── DEBUGGING.md
+├── DEBUGGING.md
+├── CHANGELOG.md
+├── CODING STANDARDS.md
+├── CONTRIBUTING.md
+├── DEPLOYMENT.md
+├── DEVOPS.md
+├── ENVIRONMENT VARIABLES.md
+├── ERROR HANDLING.md
+├── GLOSSARY.md
+├── LOGGING & MONITORING.md
+└── PERFORMANCE.md
 ```
 
 ## Contribution
