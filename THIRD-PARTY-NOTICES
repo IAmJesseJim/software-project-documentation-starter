@@ -1,0 +1,65 @@
+THIRD-PARTY NOTICES
+
+This file records third-party software and other materials that are included
+in, distributed with, or otherwise incorporated into this project.
+
+The project may depend on third-party components that are licensed separately
+from the project's own license. Each component remains subject to its
+applicable license terms. Nothing in this file changes or replaces those terms.
+
+HOW TO MAINTAIN THIS FILE
+
+For each third-party component that must be acknowledged or whose license
+notices must accompany the project:
+
+1. Add an entry using the format below.
+2. Record the exact component name and version used.
+3. Identify the copyright holder and license.
+4. Include the official source URL.
+5. Include any attribution, disclaimer, or license text that the applicable
+   license requires to be redistributed.
+6. Keep this file updated when dependencies or bundled third-party materials
+   are added, removed, upgraded, or replaced.
+
+Do not assume that every dependency uses the same license or has the same
+notice requirements. Verify the license and required notices from the
+component's official distribution or repository. Where required, include the
+full license text in a separate accompanying file or directory.
+
+THIRD-PARTY COMPONENTS
+
+No third-party components have been documented in this file yet.
+
+Replace this statement with the applicable entries when the project begins
+including or distributing third-party components.
+
+ENTRY TEMPLATE
+
+Component:
+Version:
+Copyright:
+License:
+Source:
+Modifications:
+Required attribution or notices:
+Additional information:
+
+THIRD-PARTY ASSETS AND MATERIALS
+
+Use this section for separately licensed assets or materials distributed
+with the project, such as fonts, icons, images, datasets, audio, video, or
+documentation.
+
+Asset or material:
+Creator / copyright holder:
+License or terms:
+Source:
+Required attribution or notices:
+Additional information:
+
+DISCLAIMER
+
+This file is provided for informational purposes and is not a substitute for
+reviewing the actual licenses and terms that apply to each third-party
+component or material. The project maintainers should verify compliance
+before distributing the project.
