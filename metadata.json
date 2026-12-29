@@ -41,6 +41,7 @@
     "design": "DESIGN.md",
     "setup": "SETUP.md",
     "testing": "TESTING & QA.md",
+    "security": "SECURITY.md",
     "contributing": "CONTRIBUTING.md",
     "agentInstructions": "AGENTS.md",
     "changelog": "CHANGELOG.md"
