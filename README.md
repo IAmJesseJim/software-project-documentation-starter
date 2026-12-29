@@ -117,6 +117,7 @@ cd [repository-directory]
 ├── Package.swift          # Swift
 ├── pubspec.yaml           # Dart / Flutter
 ├── THIRD-PARTY-NOTICES
+├── metadata.json
 └── LICENSE
 ```
 
