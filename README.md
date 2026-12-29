@@ -1,0 +1,80 @@
+# [Project Name]
+
+> A concise one-sentence description of the product and the problem it solves.
+
+[![Status](https://img.shields.io/badge/status-in%20development-yellow)]()
+[![License](https://img.shields.io/badge/license-TBD-lightgrey)]()
+
+## Overview
+Explain what the project does, who it serves, and why it exists. Keep this section understandable to a new contributor, stakeholder, or user.
+
+## Key capabilities
+- [Capability 1]
+- [Capability 2]
+- [Capability 3]
+
+## Documentation
+| Document | Purpose |
+|---|---|
+| [PRD.md](PRD.md) | Product goals, users, requirements, and acceptance criteria |
+| [DESIGN.md](DESIGN.md) | UX, UI, design system, and interaction rules |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | System structure, components, and technical decisions |
+| [DATABASE.md](DATABASE.md) | Data model, schema, relationships, and migrations |
+| [API.md](API.md) | API conventions, endpoints, requests, and responses |
+| [AGENTS.md](AGENTS.md) | Instructions for AI agents and automated contributors |
+| [PROJECT IMPLEMENTATION.md](PROJECT%20IMPLEMENTATION.md) | Delivery phases and implementation roadmap |
+| [SETUP.md](SETUP.md) | Local development prerequisites and setup |
+| [FEATURE DEVELOPMENT.md](FEATURE%20DEVELOPMENT.md) | Workflow for implementing features |
+| [AUTHENTICATION & SECURITY.md](AUTHENTICATION%20%26%20SECURITY.md) | Identity, access control, and security practices |
+| [MCP CONNECTION.md](MCP%20CONNECTION.md) | Model Context Protocol server and client configuration |
+| [INTEGRATIONS.md](INTEGRATIONS.md) | External services and third-party integrations |
+| [TESTING & QA.md](TESTING%20%26%20QA.md) | Test strategy and quality gates |
+| [DEBUGGING.md](DEBUGGING.md) | Troubleshooting and diagnostics |
+
+## Technology stack
+| Layer | Technology | Notes |
+|---|---|---|
+| Frontend | [e.g. Angular / React] | [Version and purpose] |
+| Backend | [e.g. Node.js / Django] | [Version and purpose] |
+| Database | [e.g. PostgreSQL] | [Hosting and purpose] |
+| Infrastructure | [e.g. Docker / cloud provider] | [Deployment notes] |
+
+## Quick start
+See [SETUP.md](SETUP.md) for the complete instructions.
+
+```bash
+git clone [repository-url]
+cd [repository-directory]
+# Install dependencies using the command for this project.
+```
+
+## Repository structure
+```text
+.
+├── README.md
+├── PRD.md
+├── DESIGN.md
+├── ARCHITECTURE.md
+├── DATABASE.md
+├── API.md
+├── AGENTS.md
+├── PROJECT IMPLEMENTATION.md
+├── SETUP.md
+├── FEATURE DEVELOPMENT.md
+├── AUTHENTICATION & SECURITY.md
+├── MCP CONNECTION.md
+├── INTEGRATIONS.md
+├── TESTING & QA.md
+└── DEBUGGING.md
+```
+
+## Contribution
+Read `AGENTS.md` and `FEATURE DEVELOPMENT.md` before making changes. Use focused branches and pull requests, include tests, and update documentation when behavior changes.
+
+## Project status
+- **Current phase:** [Discovery / Design / Development / Beta / Production]
+- **Maintainer:** [Team or owner]
+- **Last reviewed:** [YYYY-MM-DD]
+
+## License
+[Specify the license and any usage restrictions.]
