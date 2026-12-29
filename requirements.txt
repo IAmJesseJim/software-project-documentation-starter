@@ -1,0 +1,52 @@
+# requirements.txt
+#
+# PURPOSE
+# -------
+# This file lists the Python packages required by this project.
+# Python package installers such as pip can read this file to install
+# the dependencies in the current Python environment.
+#
+# INSTALLATION
+# ------------
+# From the project root, run:
+#
+#     python -m pip install -r requirements.txt
+#
+# To install into an isolated virtual environment (recommended):
+#
+#     python -m venv .venv
+#     source .venv/bin/activate        # macOS / Linux
+#     .venv\Scripts\activate           # Windows PowerShell
+#     python -m pip install -r requirements.txt
+#
+# HOW TO ADD DEPENDENCIES
+# -----------------------
+# Add one Python package per line. Prefer explicit, tested version
+# constraints so installations are reproducible.
+#
+# Examples (commented out; not installed unless uncommented):
+#
+# requests==2.32.3       # Exact version
+# django>=5.1,<6.0       # Compatible version range
+# pytest>=8.0,<9.0       # Development/testing dependency
+#
+# VERSIONING GUIDANCE
+# -------------------
+# - Use == to pin an exact version when reproducibility is important.
+# - Use >= and < to define an acceptable version range.
+# - Avoid unbounded dependencies in production applications.
+# - Review package licenses, security advisories, and compatibility before
+#   adding or upgrading dependencies.
+# - Keep this file limited to Python packages installable by pip.
+#
+# OPTIONAL / DEVELOPMENT DEPENDENCIES
+# -----------------------------------
+# For larger projects, consider maintaining separate files, for example:
+# requirements-dev.txt for testing, linting, formatting, and development tools.
+# A pyproject.toml may be preferable for modern Python project metadata,
+# dependency groups, and build configuration.
+#
+# TEMPLATE STATUS
+# ---------------
+# No dependencies are declared by default. Uncomment or add only the
+# packages that the project actually needs.
