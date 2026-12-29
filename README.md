@@ -44,6 +44,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [LOGGING & MONITORING.md](LOGGING%20%26%20MONITORING.md) | Telemetry, logs, alerts, dashboards, and incident signals |
 | [PERFORMANCE.md](PERFORMANCE.md) | Performance targets, benchmarks, and optimization guidance |
 | [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES) | Third-party components, licenses, and required notices |
+| [metadata.json](metadata.json) | Machine-readable project identity, repository, documentation, and dependency metadata |
 | [LICENSE](LICENSE) | MIT license terms for the project |
 | [requirements.txt](requirements.txt) | Python dependencies for pip |
 | [pyproject.toml](pyproject.toml) | Python project metadata and dependencies |
