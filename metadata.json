@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schemaVersion": "1.0",
+  "name": "software-project-documentation-starter",
+  "displayName": "Software Project Documentation Starter",
+  "description": "A reusable starter kit of Markdown templates for planning, designing, implementing, securing, testing, deploying, and maintaining software projects.",
+  "type": "documentation-template",
+  "status": "template",
+  "visibility": "public",
+  "owner": {
+    "name": "IAmJesseJim",
+    "type": "user"
+  },
+  "maintainer": {
+    "name": "Jesse Jim",
+    "type": "individual"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IAmJesseJim/software-project-documentation-starter.git",
+    "webUrl": "https://github.com/IAmJesseJim/software-project-documentation-starter",
+    "defaultBranch": "main"
+  },
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "languages": [
+    "Markdown",
+    "JSON",
+    "YAML",
+    "TOML",
+    "XML"
+  ],
+  "runtime": null,
+  "framework": null,
+  "documentation": {
+    "entryPoint": "README.md",
+    "architecture": "ARCHITECTURE.md",
+    "productRequirements": "PRD.md",
+    "design": "DESIGN.md",
+    "setup": "SETUP.md",
+    "testing": "TESTING & QA.md",
+    "contributing": "CONTRIBUTING.md",
+    "agentInstructions": "AGENTS.md",
+    "changelog": "CHANGELOG.md"
+  },
+  "dependencyManifests": [
+    "requirements.txt",
+    "pyproject.toml",
+    "package.json",
+    "pom.xml",
+    "build.gradle.kts",
+    "App.csproj",
+    "go.mod",
+    "Gemfile",
+    "Cargo.toml",
+    "composer.json",
+    "Package.swift",
+    "pubspec.yaml"
+  ],
+  "topics": [
+    "documentation",
+    "templates",
+    "software-engineering",
+    "developer-tools",
+    "project-management"
+  ],
+  "metadataUpdatedAt": "2026-12-30",
+  "placeholders": [
+    "README.md",
+    "PRD.md",
+    "ARCHITECTURE.md",
+    "DESIGN.md",
+    "AGENTS.md",
+    "LICENSE"
+  ]
+}
