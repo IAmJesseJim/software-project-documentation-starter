@@ -14,6 +14,9 @@ Explain what the project does, who it serves, and why it exists. Keep this secti
 - [Capability 3]
 
 ## Documentation
+
+These files form a reusable documentation starter kit, not a requirement to use every document in every project. Select the documents that match the project's architecture, technology, team, and operating practices. Remove, merge, or replace templates that are not applicable, and keep the remaining documents synchronized as the project evolves.
+
 | Document | Purpose |
 |---|---|
 | [PRD.md](PRD.md) | Product goals, users, requirements, and acceptance criteria |
