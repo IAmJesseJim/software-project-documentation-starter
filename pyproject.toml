@@ -1,0 +1,9 @@
+# Python dependency manifest and package metadata template.
+
+[project]
+name = "[project-name]"
+version = "0.1.0"
+requires-python = ">=[python-version]"
+dependencies = [
+  # "requests>=2.32.3",
+]

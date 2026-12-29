@@ -1,0 +1,16 @@
+# Dart / Flutter dependency manifest template.
+
+name: "[project_name]"
+description: "Dart / Flutter dependency manifest template"
+version: 0.1.0
+
+environment:
+  sdk: ">=[dart-min-version] <[dart-max-version]"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

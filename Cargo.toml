@@ -1,0 +1,9 @@
+# Rust dependency manifest template.
+
+[package]
+name = "[project-name]"
+version = "0.1.0"
+edition = "[rust-edition]"
+
+[dependencies]
+# example = "[crate-version]"

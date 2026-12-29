@@ -1,0 +1,6 @@
+{
+  "name": "[vendor]/[project-name]",
+  "description": "PHP dependency manifest template",
+  "require": {},
+  "require-dev": {}
+}

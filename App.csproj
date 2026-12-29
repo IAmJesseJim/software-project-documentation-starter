@@ -1,0 +1,9 @@
+<!-- C# / .NET dependency manifest template. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net[dotnet-version]</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+  </ItemGroup>
+</Project>

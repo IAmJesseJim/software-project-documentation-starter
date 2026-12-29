@@ -90,6 +90,18 @@ cd [repository-directory]
 ├── GLOSSARY.md
 ├── LOGGING & MONITORING.md
 ├── PERFORMANCE.md
+├── requirements.txt
+├── pyproject.toml
+├── package.json
+├── pom.xml
+├── build.gradle.kts
+├── App.csproj
+├── go.mod
+├── Gemfile
+├── Cargo.toml
+├── composer.json
+├── Package.swift
+├── pubspec.yaml
 └── LICENSE
 ```
 
