@@ -39,6 +39,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow and pull request expectations |
 | [PULL_REQUEST_TEMPLATE.md](github/PULL_REQUEST_TEMPLATE.md) | Standard checklist and context for pull requests |
 | [SUPPORT.md](SUPPORT.md) | Help channels, support expectations, and issue-reporting guidance |
+| [bug_report.yml](github/ISSUE_TEMPLATE/bug_report.yml) | Structured form for reporting reproducible bugs |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards and expectations for respectful participation |
 | [CODEOWNERS](CODEOWNERS) | File ownership and suggested reviewers for GitHub changes |
 | [MAINTAINERS.md](MAINTAINERS.md) | Project maintainers, ownership areas, and responsibilities |
