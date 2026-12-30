@@ -91,6 +91,7 @@ cd [repository-directory]
 ├── README.md
 ├── PRD.md
 ├── DESIGN.md
+├── ACCESSIBILITY.md
 ├── ARCHITECTURE.md
 ├── DATABASE.md
 ├── API.md
