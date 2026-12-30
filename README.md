@@ -37,6 +37,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [CHANGELOG.md](CHANGELOG.md) | User-facing changes and release history |
 | [CODING STANDARDS.md](CODING%20STANDARDS.md) | Language, formatting, naming, and code review conventions |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow and pull request expectations |
+| [CODEOWNERS](CODEOWNERS) | File ownership and suggested reviewers for GitHub changes |
 | [DEPLOYMENT.md](DEPLOYMENT.md) | Build, release, environment, and rollback procedures |
 | [DEVOPS.md](DEVOPS.md) | CI/CD, infrastructure, automation, and operational workflows |
 | [RUNBOOKS.md](RUNBOOKS.md) | Step-by-step procedures for recurring operations and incidents |
