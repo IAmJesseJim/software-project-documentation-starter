@@ -15,6 +15,12 @@
     "name": "Jesse Jim",
     "type": "individual"
   },
+  "maintainers": [
+    {
+      "name": "Jesse Jim",
+      "type": "individual"
+    }
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/IAmJesseJim/software-project-documentation-starter.git",
