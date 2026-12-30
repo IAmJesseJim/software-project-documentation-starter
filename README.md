@@ -39,6 +39,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow and pull request expectations |
 | [DEPLOYMENT.md](DEPLOYMENT.md) | Build, release, environment, and rollback procedures |
 | [DEVOPS.md](DEVOPS.md) | CI/CD, infrastructure, automation, and operational workflows |
+| [RUNBOOKS.md](RUNBOOKS.md) | Step-by-step procedures for recurring operations and incidents |
 | [ENVIRONMENT VARIABLES.md](ENVIRONMENT%20VARIABLES.md) | Configuration variables and environment-specific settings |
 | [ERROR HANDLING.md](ERROR%20HANDLING.md) | Error contracts, recovery behavior, and reporting conventions |
 | [GLOSSARY.md](GLOSSARY.md) | Project terminology and shared domain definitions |
