@@ -19,7 +19,8 @@
     "type": "git",
     "url": "https://github.com/IAmJesseJim/software-project-documentation-starter.git",
     "webUrl": "https://github.com/IAmJesseJim/software-project-documentation-starter",
-    "defaultBranch": "main"
+    "defaultBranch": "main",
+    "ignoreFile": ".gitignore"
   },
   "license": {
     "type": "MIT",
