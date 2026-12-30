@@ -105,6 +105,8 @@ cd [repository-directory]
 ├── CHANGELOG.md
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
+├── github/
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
