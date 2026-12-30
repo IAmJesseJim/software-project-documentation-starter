@@ -105,6 +105,7 @@ cd [repository-directory]
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
+├── MAINTAINERS.md
 ├── DEPLOYMENT.md
 ├── DEVOPS.md
 ├── RUNBOOKS.md
