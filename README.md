@@ -102,6 +102,7 @@ cd [repository-directory]
 ├── CHANGELOG.md
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
 ├── DEPLOYMENT.md
 ├── DEVOPS.md
