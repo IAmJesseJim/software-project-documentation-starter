@@ -107,7 +107,9 @@ cd [repository-directory]
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
 ├── github/
-│   └── PULL_REQUEST_TEMPLATE.md
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── ISSUE_TEMPLATE/
+│       └── bug_report.yml
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
