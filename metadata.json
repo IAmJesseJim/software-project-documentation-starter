@@ -45,7 +45,8 @@
     "security": "SECURITY.md",
     "contributing": "CONTRIBUTING.md",
     "agentInstructions": "AGENTS.md",
-    "changelog": "CHANGELOG.md"
+    "changelog": "CHANGELOG.md",
+    "runbooks": "RUNBOOKS.md"
   },
   "dependencyManifests": [
     "requirements.txt",
