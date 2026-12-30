@@ -1,0 +1,12 @@
+# Issue chooser configuration.
+# Blank issues remain enabled so contributors are not blocked if no form fits.
+blank_issues_enabled: true
+
+# Uncomment and replace OWNER/REPOSITORY after enabling the relevant destinations.
+# contact_links:
+#   - name: Community discussions
+#     url: https://github.com/OWNER/REPOSITORY/discussions
+#     about: Ask usage questions and discuss ideas with the community.
+#   - name: Private security vulnerability reporting
+#     url: https://github.com/OWNER/REPOSITORY/security/advisories/new
+#     about: Privately report a suspected security vulnerability. Do not disclose it publicly.
