@@ -1,0 +1,26 @@
+# GitHub CODEOWNERS file
+#
+# Replace placeholders with valid GitHub usernames or organization/team handles.
+# Team owners must have access to this repository.
+# This file suggests reviewers; it does not grant repository permissions.
+#
+# Example rules (uncomment and customize):
+# *                         @ORG/maintainers
+# /docs/                    @ORG/documentation
+# /docs/security/           @ORG/security
+# /src/                     @ORG/engineering
+# /frontend/                @ORG/frontend
+# /backend/                 @ORG/backend
+# /infrastructure/          @ORG/platform
+# /tests/                   @ORG/qa
+# /.github/                 @ORG/maintainers
+# /CODEOWNERS               @ORG/maintainers
+#
+# Individual owner example:
+# /src/payments/            @github-username
+#
+# Patterns are evaluated top to bottom; the last matching pattern determines
+# the owners for a path. Configure branch protection or repository rules if
+# code-owner approval should be required before merging.
+#
+# This starter file intentionally contains no active ownership rules.
