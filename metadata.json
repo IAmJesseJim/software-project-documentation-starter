@@ -47,6 +47,7 @@
     "architecture": "ARCHITECTURE.md",
     "productRequirements": "PRD.md",
     "design": "DESIGN.md",
+    "accessibility": "ACCESSIBILITY.md",
     "setup": "SETUP.md",
     "testing": "TESTING & QA.md",
     "security": "SECURITY.md",
