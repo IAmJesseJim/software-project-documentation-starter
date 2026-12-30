@@ -51,6 +51,7 @@
     "testing": "TESTING & QA.md",
     "security": "SECURITY.md",
     "contributing": "CONTRIBUTING.md",
+    "pullRequestTemplate": "github/PULL_REQUEST_TEMPLATE.md",
     "support": "SUPPORT.md",
     "codeOfConduct": "CODE_OF_CONDUCT.md",
     "agentInstructions": "AGENTS.md",
