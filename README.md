@@ -71,6 +71,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [GLOSSARY.md](GLOSSARY.md) | Project terminology and shared domain definitions |
 | [LOGGING & MONITORING.md](LOGGING%20%26%20MONITORING.md) | Telemetry, logs, alerts, dashboards, and incident signals |
 | [PERFORMANCE.md](PERFORMANCE.md) | Performance targets, benchmarks, and optimization guidance |
+| [SLA.md](SLA.md) | Availability, response, support, measurement, and remediation commitments |
 | [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES) | Third-party components, licenses, and required notices |
 | [metadata.json](metadata.json) | Machine-readable project identity, repository, documentation, and dependency metadata |
 | [LICENSE](LICENSE) | MIT license terms for the project |
