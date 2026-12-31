@@ -109,7 +109,8 @@ cd [repository-directory]
 ├── ARCHITECTURE.md
 ├── DECISION-RECORDS.md
 ├── decisions/
-│   └── README.md
+│   ├── README.md
+│   └── ADR-TEMPLATE.md
 ├── DATABASE.md
 ├── API.md
 ├── AGENTS.md
