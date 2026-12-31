@@ -30,6 +30,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [ROADMAP.md](ROADMAP.md) | Planned features, milestones, priorities, and long-term direction |
 | [RISK-REGISTER.md](RISK-REGISTER.md) | Identified risks, likelihood, impact, ownership, and mitigation actions |
 | [SETUP.md](SETUP.md) | Local development prerequisites and setup |
+| [DEPENDENCY-MANAGEMENT.md](DEPENDENCY-MANAGEMENT.md) | Dependency selection, updates, locking, security, and maintenance practices |
 | [FEATURE DEVELOPMENT.md](FEATURE%20DEVELOPMENT.md) | Workflow for implementing features |
 | [AUTHENTICATION & SECURITY.md](AUTHENTICATION%20%26%20SECURITY.md) | Identity, access control, and security practices |
 | [SECURITY.md](SECURITY.md) | Vulnerability reporting and coordinated disclosure policy |
