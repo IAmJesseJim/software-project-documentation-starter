@@ -116,6 +116,7 @@ cd [repository-directory]
 │   └── ADR-TEMPLATE.md
 ├── DATABASE.md
 ├── BACKUP-AND-RESTORE.md
+├── DATA-RETENTION.md
 ├── API.md
 ├── AGENTS.md
 ├── PROJECT IMPLEMENTATION.md
