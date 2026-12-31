@@ -42,6 +42,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [SUPPORT.md](SUPPORT.md) | Help channels, support expectations, and issue-reporting guidance |
 | [bug_report.yml](github/ISSUE_TEMPLATE/bug_report.yml) | Structured form for reporting reproducible bugs |
 | [config.yml](github/ISSUE_TEMPLATE/config.yml) | GitHub issue-template chooser and contact-link settings |
+| [documentation.yml](github/ISSUE_TEMPLATE/documentation.yml) | Structured form for documentation change requests |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards and expectations for respectful participation |
 | [CODEOWNERS](CODEOWNERS) | File ownership and suggested reviewers for GitHub changes |
 | [MAINTAINERS.md](MAINTAINERS.md) | Project maintainers, ownership areas, and responsibilities |
