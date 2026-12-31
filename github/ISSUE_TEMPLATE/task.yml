@@ -1,0 +1,41 @@
+name: Task
+description: Track a defined piece of work that is not primarily a bug or feature proposal.
+title: "[Task]: "
+labels: ["task", "needs-triage"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: State what needs to be completed.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Purpose and context
+      description: Why is this work needed?
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Scope and deliverables
+      placeholder: |
+        - [ ] Deliverable one
+        - [ ] Deliverable two
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Completion criteria
+      description: How will completion be verified?
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and related work
+    validations:
+      required: false
