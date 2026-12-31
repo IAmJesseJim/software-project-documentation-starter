@@ -25,6 +25,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System structure, components, and technical decisions |
 | [DECISION-RECORDS.md](DECISION-RECORDS.md) | Architecture decisions, context, alternatives, and consequences |
 | [decisions/README.md](decisions/README.md) | Index and navigation for individual architectural decision records |
+| [ADR-TEMPLATE.md](decisions/ADR-TEMPLATE.md) | Template for documenting an architectural decision and its consequences |
 | [DATABASE.md](DATABASE.md) | Data model, schema, relationships, and migrations |
 | [API.md](API.md) | API conventions, endpoints, requests, and responses |
 | [AGENTS.md](AGENTS.md) | Instructions for AI agents and automated contributors |
