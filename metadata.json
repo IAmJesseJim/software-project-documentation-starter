@@ -45,6 +45,7 @@
   "documentation": {
     "entryPoint": "README.md",
     "architecture": "ARCHITECTURE.md",
+    "decisionRecords": "DECISION-RECORDS.md",
     "productRequirements": "PRD.md",
     "design": "DESIGN.md",
     "accessibility": "ACCESSIBILITY.md",
