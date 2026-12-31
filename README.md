@@ -120,7 +120,8 @@ cd [repository-directory]
 │       ├── config.yml
 │       ├── documentation.yml
 │       ├── feature_request.yml
-│       └── question.yml
+│       ├── question.yml
+│       └── task.yml
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
