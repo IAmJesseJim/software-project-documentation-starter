@@ -40,6 +40,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [CHANGELOG.md](CHANGELOG.md) | User-facing changes and release history |
 | [RELEASE.md](RELEASE.md) | Release process, approvals, versioning, and rollback guidance |
 | [VERSIONING.md](VERSIONING.md) | Release numbering schemes, compatibility rules, and migration expectations |
+| [DEPRECATION-POLICY.md](DEPRECATION-POLICY.md) | Deprecation timelines, notices, migration support, and removal rules |
 | [CODING STANDARDS.md](CODING%20STANDARDS.md) | Language, formatting, naming, and code review conventions |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow and pull request expectations |
 | [PULL_REQUEST_TEMPLATE.md](github/PULL_REQUEST_TEMPLATE.md) | Standard checklist and context for pull requests |
