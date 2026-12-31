@@ -118,6 +118,7 @@ cd [repository-directory]
 ├── DATABASE.md
 ├── BACKUP-AND-RESTORE.md
 ├── DATA-RETENTION.md
+├── DISASTER-RECOVERY.md
 ├── API.md
 ├── AGENTS.md
 ├── PROJECT IMPLEMENTATION.md
