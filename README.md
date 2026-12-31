@@ -28,6 +28,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [ADR-TEMPLATE.md](decisions/ADR-TEMPLATE.md) | Template for documenting an architectural decision and its consequences |
 | [DATABASE.md](DATABASE.md) | Data model, schema, relationships, and migrations |
 | [BACKUP-AND-RESTORE.md](BACKUP-AND-RESTORE.md) | Backup schedules, retention, recovery procedures, and restore validation |
+| [DATA-RETENTION.md](DATA-RETENTION.md) | Retention periods, archival rules, deletion schedules, and data disposal controls |
 | [API.md](API.md) | API conventions, endpoints, requests, and responses |
 | [AGENTS.md](AGENTS.md) | Instructions for AI agents and automated contributors |
 | [PROJECT IMPLEMENTATION.md](PROJECT%20IMPLEMENTATION.md) | Delivery phases and implementation roadmap |
