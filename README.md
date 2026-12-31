@@ -116,7 +116,8 @@ cd [repository-directory]
 │   └── ISSUE_TEMPLATE/
 │       ├── bug_report.yml
 │       ├── config.yml
-│       └── documentation.yml
+│       ├── documentation.yml
+│       └── feature_request.yml
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
