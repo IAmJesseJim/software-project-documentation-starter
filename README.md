@@ -131,6 +131,7 @@ cd [repository-directory]
 ├── RELEASE.md
 ├── VERSIONING.md
 ├── DEPRECATION-POLICY.md
+├── COMPATIBILITY.md
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
 ├── github/
