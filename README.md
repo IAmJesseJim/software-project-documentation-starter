@@ -118,7 +118,8 @@ cd [repository-directory]
 │       ├── bug_report.yml
 │       ├── config.yml
 │       ├── documentation.yml
-│       └── feature_request.yml
+│       ├── feature_request.yml
+│       └── question.yml
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
