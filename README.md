@@ -107,6 +107,8 @@ cd [repository-directory]
 ├── ACCESSIBILITY.md
 ├── ARCHITECTURE.md
 ├── DECISION-RECORDS.md
+├── decisions/
+│   └── README.md
 ├── DATABASE.md
 ├── API.md
 ├── AGENTS.md
