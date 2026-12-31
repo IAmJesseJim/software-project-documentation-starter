@@ -23,6 +23,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [DESIGN.md](DESIGN.md) | UX, UI, design system, and interaction rules |
 | [ACCESSIBILITY.md](ACCESSIBILITY.md) | Accessibility requirements, testing, and inclusive design standards |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System structure, components, and technical decisions |
+| [DECISION-RECORDS.md](DECISION-RECORDS.md) | Architecture decisions, context, alternatives, and consequences |
 | [DATABASE.md](DATABASE.md) | Data model, schema, relationships, and migrations |
 | [API.md](API.md) | API conventions, endpoints, requests, and responses |
 | [AGENTS.md](AGENTS.md) | Instructions for AI agents and automated contributors |
