@@ -57,6 +57,7 @@
     "issueTemplateConfig": "github/ISSUE_TEMPLATE/config.yml",
     "documentationIssueTemplate": "github/ISSUE_TEMPLATE/documentation.yml",
     "featureRequestTemplate": "github/ISSUE_TEMPLATE/feature_request.yml",
+    "questionTemplate": "github/ISSUE_TEMPLATE/question.yml",
     "support": "SUPPORT.md",
     "codeOfConduct": "CODE_OF_CONDUCT.md",
     "agentInstructions": "AGENTS.md",
