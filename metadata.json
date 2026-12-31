@@ -55,6 +55,7 @@
     "pullRequestTemplate": "github/PULL_REQUEST_TEMPLATE.md",
     "bugReportTemplate": "github/ISSUE_TEMPLATE/bug_report.yml",
     "issueTemplateConfig": "github/ISSUE_TEMPLATE/config.yml",
+    "documentationIssueTemplate": "github/ISSUE_TEMPLATE/documentation.yml",
     "support": "SUPPORT.md",
     "codeOfConduct": "CODE_OF_CONDUCT.md",
     "agentInstructions": "AGENTS.md",
