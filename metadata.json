@@ -58,6 +58,7 @@
     "documentationIssueTemplate": "github/ISSUE_TEMPLATE/documentation.yml",
     "featureRequestTemplate": "github/ISSUE_TEMPLATE/feature_request.yml",
     "questionTemplate": "github/ISSUE_TEMPLATE/question.yml",
+    "taskTemplate": "github/ISSUE_TEMPLATE/task.yml",
     "support": "SUPPORT.md",
     "codeOfConduct": "CODE_OF_CONDUCT.md",
     "agentInstructions": "AGENTS.md",
