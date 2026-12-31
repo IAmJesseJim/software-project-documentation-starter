@@ -36,6 +36,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [TESTING & QA.md](TESTING%20%26%20QA.md) | Test strategy and quality gates |
 | [DEBUGGING.md](DEBUGGING.md) | Troubleshooting and diagnostics |
 | [CHANGELOG.md](CHANGELOG.md) | User-facing changes and release history |
+| [RELEASE.md](RELEASE.md) | Release process, approvals, versioning, and rollback guidance |
 | [CODING STANDARDS.md](CODING%20STANDARDS.md) | Language, formatting, naming, and code review conventions |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow and pull request expectations |
 | [PULL_REQUEST_TEMPLATE.md](github/PULL_REQUEST_TEMPLATE.md) | Standard checklist and context for pull requests |
