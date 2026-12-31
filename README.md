@@ -112,6 +112,7 @@ cd [repository-directory]
 ├── TESTING & QA.md
 ├── DEBUGGING.md
 ├── CHANGELOG.md
+├── RELEASE.md
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
 ├── github/
