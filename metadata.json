@@ -64,6 +64,7 @@
     "agentInstructions": "AGENTS.md",
     "changelog": "CHANGELOG.md",
     "release": "RELEASE.md",
+    "versioning": "VERSIONING.md",
     "runbooks": "RUNBOOKS.md"
   },
   "dependencyManifests": [
