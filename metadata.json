@@ -54,6 +54,7 @@
     "setup": "SETUP.md",
     "testing": "TESTING & QA.md",
     "security": "SECURITY.md",
+    "dataRetention": "DATA-RETENTION.md",
     "contributing": "CONTRIBUTING.md",
     "pullRequestTemplate": "github/PULL_REQUEST_TEMPLATE.md",
     "bugReportTemplate": "github/ISSUE_TEMPLATE/bug_report.yml",
