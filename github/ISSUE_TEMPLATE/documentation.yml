@@ -1,0 +1,46 @@
+name: Documentation improvement
+description: Report missing, incorrect, unclear, or outdated documentation.
+title: "[Docs]: "
+labels: ["documentation", "needs-triage"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Documentation location
+      description: File path, heading, page, or URL.
+      placeholder: README.md — Installation
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Type of issue
+      options:
+        - Incorrect information
+        - Missing information
+        - Unclear explanation
+        - Outdated information
+        - Typographical or formatting issue
+        - Broken link or example
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs to change?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I checked for an existing report of this issue.
+          required: true
