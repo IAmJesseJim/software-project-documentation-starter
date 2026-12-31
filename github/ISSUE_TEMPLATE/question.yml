@@ -1,0 +1,36 @@
+name: Question
+description: Ask about using, configuring, or understanding the project.
+title: "[Question]: "
+labels: ["question", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the project documentation first. Do not post credentials, private data, or security vulnerabilities here.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: State your question and provide relevant context.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant context
+      description: Include versions or a minimal example. Remove secrets first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I checked the documentation and existing discussions/issues.
+          required: true
