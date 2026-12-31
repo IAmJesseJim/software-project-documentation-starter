@@ -64,6 +64,7 @@
     "agentInstructions": "AGENTS.md",
     "changelog": "CHANGELOG.md",
     "release": "RELEASE.md",
+    "roadmap": "ROADMAP.md",
     "versioning": "VERSIONING.md",
     "runbooks": "RUNBOOKS.md"
   },
