@@ -54,6 +54,7 @@
     "setup": "SETUP.md",
     "testing": "TESTING & QA.md",
     "security": "SECURITY.md",
+    "privacy": "PRIVACY.md",
     "dataRetention": "DATA-RETENTION.md",
     "disasterRecovery": "DISASTER-RECOVERY.md",
     "contributing": "CONTRIBUTING.md",
