@@ -107,6 +107,7 @@ cd [repository-directory]
 ├── AGENTS.md
 ├── PROJECT IMPLEMENTATION.md
 ├── ROADMAP.md
+├── RISK-REGISTER.md
 ├── SETUP.md
 ├── FEATURE DEVELOPMENT.md
 ├── AUTHENTICATION & SECURITY.md
