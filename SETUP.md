@@ -45,18 +45,18 @@ Replace this with the actual command for the selected stack. Common dependency m
 
 For Python, `requirements.txt` is a valid dependency manifest and is used with pip, but it is not the only modern option; `pyproject.toml` is also commonly used for Python package metadata and dependencies.
 
-The repository includes template copies of these manifests at the project root:
+The repository includes template copies of these manifests in the `dependencies/` directory:
 
-- Python: `requirements.txt` and `pyproject.toml`
-- JavaScript / TypeScript: `package.json`
-- Java: `pom.xml` and `build.gradle.kts`
-- C# / .NET: `App.csproj`
-- Go: `go.mod`
-- Ruby: `Gemfile`
-- Rust: `Cargo.toml`
-- PHP: `composer.json`
-- Swift: `Package.swift`
-- Dart / Flutter: `pubspec.yaml`
+- Python: `dependencies/requirements.txt` and `dependencies/pyproject.toml`
+- JavaScript / TypeScript: `dependencies/package.json`
+- Java: `dependencies/pom.xml` and `dependencies/build.gradle.kts`
+- C# / .NET: `dependencies/App.csproj`
+- Go: `dependencies/go.mod`
+- Ruby: `dependencies/Gemfile`
+- Rust: `dependencies/Cargo.toml`
+- PHP: `dependencies/composer.json`
+- Swift: `dependencies/Package.swift`
+- Dart / Flutter: `dependencies/pubspec.yaml`
 
 ## 5. Environment configuration
 Create a local environment file from the safe example template:
