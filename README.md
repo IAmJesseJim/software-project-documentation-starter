@@ -114,6 +114,7 @@ cd [repository-directory]
 │   ├── README.md
 │   └── ADR-TEMPLATE.md
 ├── DATABASE.md
+├── BACKUP-AND-RESTORE.md
 ├── API.md
 ├── AGENTS.md
 ├── PROJECT IMPLEMENTATION.md
