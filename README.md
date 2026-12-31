@@ -40,6 +40,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [FEATURE DEVELOPMENT.md](FEATURE%20DEVELOPMENT.md) | Workflow for implementing features |
 | [AUTHENTICATION & SECURITY.md](AUTHENTICATION%20%26%20SECURITY.md) | Identity, access control, and security practices |
 | [SECURITY.md](SECURITY.md) | Vulnerability reporting and coordinated disclosure policy |
+| [PRIVACY.md](PRIVACY.md) | Personal data collection, use, sharing, rights, and privacy controls |
 | [MCP CONNECTION.md](MCP%20CONNECTION.md) | Model Context Protocol server and client configuration |
 | [INTEGRATIONS.md](INTEGRATIONS.md) | External services and third-party integrations |
 | [TESTING & QA.md](TESTING%20%26%20QA.md) | Test strategy and quality gates |
