@@ -46,6 +46,7 @@
     "entryPoint": "README.md",
     "architecture": "ARCHITECTURE.md",
     "decisionRecords": "DECISION-RECORDS.md",
+    "decisionRecordsIndex": "decisions/README.md",
     "productRequirements": "PRD.md",
     "design": "DESIGN.md",
     "accessibility": "ACCESSIBILITY.md",
