@@ -74,6 +74,7 @@
     "riskRegister": "RISK-REGISTER.md",
     "deprecationPolicy": "DEPRECATION-POLICY.md",
     "dependencyManagement": "DEPENDENCY-MANAGEMENT.md",
+    "sla": "SLA.md",
     "versioning": "VERSIONING.md",
     "runbooks": "RUNBOOKS.md"
   },
