@@ -114,6 +114,7 @@ cd [repository-directory]
 ├── DEBUGGING.md
 ├── CHANGELOG.md
 ├── RELEASE.md
+├── VERSIONING.md
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
 ├── github/
