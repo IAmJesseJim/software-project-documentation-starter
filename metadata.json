@@ -67,6 +67,7 @@
     "roadmap": "ROADMAP.md",
     "riskRegister": "RISK-REGISTER.md",
     "deprecationPolicy": "DEPRECATION-POLICY.md",
+    "dependencyManagement": "DEPENDENCY-MANAGEMENT.md",
     "versioning": "VERSIONING.md",
     "runbooks": "RUNBOOKS.md"
   },
