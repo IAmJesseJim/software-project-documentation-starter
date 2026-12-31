@@ -120,6 +120,7 @@ cd [repository-directory]
 ├── CHANGELOG.md
 ├── RELEASE.md
 ├── VERSIONING.md
+├── DEPRECATION-POLICY.md
 ├── CODING STANDARDS.md
 ├── CONTRIBUTING.md
 ├── github/
