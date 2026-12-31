@@ -111,6 +111,7 @@ cd [repository-directory]
 ├── ROADMAP.md
 ├── RISK-REGISTER.md
 ├── SETUP.md
+├── DEPENDENCY-MANAGEMENT.md
 ├── FEATURE DEVELOPMENT.md
 ├── AUTHENTICATION & SECURITY.md
 ├── SECURITY.md
