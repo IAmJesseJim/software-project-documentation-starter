@@ -114,7 +114,8 @@ cd [repository-directory]
 │   ├── PULL_REQUEST_TEMPLATE.md
 │   └── ISSUE_TEMPLATE/
 │       ├── bug_report.yml
-│       └── config.yml
+│       ├── config.yml
+│       └── documentation.yml
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
