@@ -47,6 +47,7 @@
     "architecture": "ARCHITECTURE.md",
     "decisionRecords": "DECISION-RECORDS.md",
     "decisionRecordsIndex": "decisions/README.md",
+    "adrTemplate": "decisions/ADR-TEMPLATE.md",
     "productRequirements": "PRD.md",
     "design": "DESIGN.md",
     "accessibility": "ACCESSIBILITY.md",
