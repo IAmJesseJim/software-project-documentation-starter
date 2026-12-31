@@ -27,6 +27,7 @@ These files form a reusable documentation starter kit, not a requirement to use 
 | [API.md](API.md) | API conventions, endpoints, requests, and responses |
 | [AGENTS.md](AGENTS.md) | Instructions for AI agents and automated contributors |
 | [PROJECT IMPLEMENTATION.md](PROJECT%20IMPLEMENTATION.md) | Delivery phases and implementation roadmap |
+| [ROADMAP.md](ROADMAP.md) | Planned features, milestones, priorities, and long-term direction |
 | [SETUP.md](SETUP.md) | Local development prerequisites and setup |
 | [FEATURE DEVELOPMENT.md](FEATURE%20DEVELOPMENT.md) | Workflow for implementing features |
 | [AUTHENTICATION & SECURITY.md](AUTHENTICATION%20%26%20SECURITY.md) | Identity, access control, and security practices |
