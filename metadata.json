@@ -65,6 +65,7 @@
     "changelog": "CHANGELOG.md",
     "release": "RELEASE.md",
     "roadmap": "ROADMAP.md",
+    "riskRegister": "RISK-REGISTER.md",
     "versioning": "VERSIONING.md",
     "runbooks": "RUNBOOKS.md"
   },
