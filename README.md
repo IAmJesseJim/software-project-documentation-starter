@@ -112,7 +112,8 @@ cd [repository-directory]
 ├── github/
 │   ├── PULL_REQUEST_TEMPLATE.md
 │   └── ISSUE_TEMPLATE/
-│       └── bug_report.yml
+│       ├── bug_report.yml
+│       └── config.yml
 ├── SUPPORT.md
 ├── CODE_OF_CONDUCT.md
 ├── CODEOWNERS
