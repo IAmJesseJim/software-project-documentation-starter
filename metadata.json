@@ -75,6 +75,7 @@
     "deprecationPolicy": "DEPRECATION-POLICY.md",
     "dependencyManagement": "DEPENDENCY-MANAGEMENT.md",
     "sla": "SLA.md",
+    "sloSli": "SLO-SLI.md",
     "versioning": "VERSIONING.md",
     "runbooks": "RUNBOOKS.md"
   },
