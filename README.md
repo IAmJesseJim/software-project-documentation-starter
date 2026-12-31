@@ -105,6 +105,7 @@ cd [repository-directory]
 ├── DESIGN.md
 ├── ACCESSIBILITY.md
 ├── ARCHITECTURE.md
+├── DECISION-RECORDS.md
 ├── DATABASE.md
 ├── API.md
 ├── AGENTS.md
